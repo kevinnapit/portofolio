@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Developer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'ibm-plex-mono': ['IBM Plex Mono', 'monospace'],
+                    },
+                    colors: {
+                        pastelBlue: '#A7C7E7',
+                        pastelYellow: '#FDFD96',
+                        pastelGreen: '#C1E1C1',
+                        pastelPink: '#FFD1DC',
+                    },
+                    boxShadow: {
+                        '3d': '4px 4px 0px 0px rgba(0,0,0,0.8)',
+                        '3d-hover': '2px 2px 0px 0px rgba(0,0,0,0.8)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .skill-item::before {
+            content: "▹";
+            margin-right: 8px;
+            color: #4A5568;
+        }
+    </style>
+</head>
+<body class="font-ibm-plex-mono bg-[#FAFAFA] text-gray-800">
+    <!-- Navigation -->
+    <nav class="container mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+            <div class="text-xl font-bold">devPortfolio</div>
+            <div class="flex space-x-4">
+                <a href="#about" class="px-4 py-2 hover:text-pastelBlue transition">About</a>
+                <a href="#skills" class="px-4 py-2 hover:text-pastelBlue transition">Skills</a>
+                <a href="#projects" class="px-4 py-2 hover:text-pastelBlue transition">Projects</a>
+                <button class="bg-pastelBlue px-4 py-2 rounded-md shadow-3d hover:shadow-3d-hover hover:-translate-y-0.5 transition">Contact</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="container mx-auto px-6 py-20 flex flex-col md:flex-row items-center">
+        <div class="md:w-1/2 mb-10 md:mb-0">
+            <img src="https://illustrations.popsy.co/amber/web-developer.svg" alt="Developer Illustration" class="w-4/5 mx-auto">
+        </div>
+        <div class="md:w-1/2">
+            <h1 class="text-5xl font-bold mb-4">HI, I'M <span class="text-pastelBlue">ALEX</span></h1>
+            <p class="text-xl mb-6">Frontend Developer with a passion for creating clean, functional, and playful web experiences.</p>
+            <button class="bg-pastelYellow px-6 py-3 rounded-md shadow-3d hover:shadow-3d-hover hover:-translate-y-0.5 transition font-medium">View My Work →</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-pastelBlue bg-opacity-20 py-16">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-8 text-center">About Me</h2>
+            <div class="max-w-2xl mx-auto bg-white p-8 rounded-lg shadow-md">
+                <p class="mb-4">I'm a self-taught web developer with 3 years of experience building responsive websites and web applications.</p>
+                <p class="mb-4">I believe in the power of minimal design combined with playful interactions to create memorable user experiences.</p>
+                <p>When I'm not coding, you can find me sketching UI ideas or exploring new coffee shops.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center">My Skills</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-4xl mx-auto">
+                <div class="skill-item bg-white p-4 rounded-lg shadow-md">HTML</div>
+                <div class="skill-item bg-white p-4 rounded-lg shadow-md">CSS/Tailwind</div>
+                <div class="skill-item bg-white p-4 rounded-lg shadow-md">JavaScript</div>
+                <div class="skill-item bg-white p-4 rounded-lg shadow-md">React</div>
+                <div class="skill-item bg-white p-4 rounded-lg shadow-md">Node.js</div>
+                <div class="skill-item bg-white p-4 rounded-lg shadow-md">PHP</div>
+                <div class="skill-item bg-white p-4 rounded-lg shadow-md">MySQL</div>
+                <div class="skill-item bg-white p-4 rounded-lg shadow-md">Git</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="bg-pastelGreen bg-opacity-20 py-16">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center">Featured Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-3d hover:shadow-3d-hover hover:-translate-y-1 transition">
+                    <div class="bg-pastelPink h-40 rounded-md mb-4 flex items-center justify-center">
+                        <span class="text-2xl font-bold">E-Commerce Site</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">ShopEasy</h3>
+                    <p class="mb-4">A minimalist e-commerce platform built with React and Node.js.</p>
+                    <button class="text-pastelBlue font-medium">View Project →</button>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-3d hover:shadow-3d-hover hover:-translate-y-1 transition">
+                    <div class="bg-pastelYellow h-40 rounded-md mb-4 flex items-center justify-center">
+                        <span class="text-2xl font-bold">Task Manager</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Taskify</h3>
+                    <p class="mb-4">A playful todo app with drag-and-drop functionality.</p>
+                    <button class="text-pastelBlue font-medium">View Project →</button>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-3d hover:shadow-3d-hover hover:-translate-y-1 transition">
+                    <div class="bg-pastelBlue h-40 rounded-md mb-4 flex items-center justify-center">
+                        <span class="text-2xl font-bold">Weather App</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Cloudy</h3>
+                    <p class="mb-4">Real-time weather application with animated icons.</p>
+                    <button class="text-pastelBlue font-medium">View Project →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-16">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center">Get In Touch</h2>
+            <div class="max-w-md mx-auto bg-white p-8 rounded-lg shadow-md">
+                <p class="mb-6 text-center">Have a project in mind or want to collaborate? Feel free to reach out!</p>
+                <div class="flex flex-col space-y-4">
+                    <button class="bg-pastelBlue px-6 py-3 rounded-md shadow-3d hover:shadow-3d-hover hover:-translate-y-0.5 transition font-medium text-center">Email Me</button>
+                    <button class="bg-gray-800 text-white px-6 py-3 rounded-md shadow-3d hover:shadow-3d-hover hover:-translate-y-0.5 transition font-medium text-center">LinkedIn</button>
+                    <button class="bg-gray-700 text-white px-6 py-3 rounded-md shadow-3d hover:shadow-3d-hover hover:-translate-y-0.5 transition font-medium text-center">GitHub</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>© 2023 Alex's Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
